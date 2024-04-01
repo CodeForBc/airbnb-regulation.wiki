@@ -4,6 +4,6 @@ airbnb-regulation
 * Single Process that consist of two modules
 
 * Data Injection Module
-** Ingest data from Airbnb
-** Map and validate data
-** Store in database
+    * Ingest data from Airbnb
+    * Map and validate data
+    * Store in database
