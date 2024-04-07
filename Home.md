@@ -31,27 +31,7 @@
 - **Start Date**: `2024-04-10`
 - **End Date**: `2024-07-10`
 - **Milestones**:
-    - Phase 1 MVP: 1 month
-        1. Listing ingestion can obtain all of Airbnb Vancouver listings
-        2. Listing ingestion can obtain listing location and registration number
-        3. Policy evaluation engine created with a mock policy
-        4. Listing can be store via mock repository
-        5. Listings can be fetched via mock repository
-        6. Report generated with fake data
-    - Phase 2 MUP: 1 month
-        1. Listing ingestion automated running with weekly cadence
-        2. Policy evaluation engine can evaluate with Business Registration Number policy
-        3. Listings stored via repo
-        4. Listings fetched via repo
-        5. Report generated with real data
-        6. Report stored
-        7. Infrastructure setup
-    - Phase 3: 1 month
-        1. Listing ingestion automated running with weekly cadence
-        2. Ingestion listings in all of lower mainland
-        3. Possible additional policies added or Business registration number policy refined
-        4. Report generated with real data
-        5. Report stored
+- ***TBD***
 
 ## 6. Key Stakeholders
 - Government of BC
