@@ -7,9 +7,10 @@
 ## 2. Project Objectives
 
 - Determine if Airbnb listing violates BC short-term rental policy
-- Generate report on Airbnb listings that violates BC rental policy
-- Generate report on a weekly cadence
-- Store reports for future analysis
+- Aggregate short-term rental stats
+- Generate dashboard on Airbnb listings that violates BC rental policy
+- Update dashboard on a weekly cadence
+- Store data for future analysis
 
 ## 3. Project Scope
 - **In Scope**:
