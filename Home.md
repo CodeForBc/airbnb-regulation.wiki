@@ -18,7 +18,7 @@
     - BC Short-term rental policy violation check
         1. Valid business registration number
     - Time range: now to the future
-    - Report: Contains which policy is violated
+    - Dashboard: Contains which policy is violated and STR stats
 - **Out of Scope**:
     - Time range: no reporting in the past
     - Sorting/Grouping of report
@@ -28,8 +28,8 @@
 - Storage: min: 0$-10$/month - can be done on local machines
 
 ## 5. Project Timeline
-- **Start Date**: `2024-01-20`
-- **End Date**: `2024-04-20`
+- **Start Date**: `2024-04-10`
+- **End Date**: `2024-07-10`
 - **Milestones**:
     - Phase 1 MVP: 1 month
         1. Listing ingestion can obtain all of Airbnb Vancouver listings
@@ -57,25 +57,20 @@
 - Government of BC
 - Sam (our dear concerned citizen)
 
-## 7. Project Manager and Team
-- **Project Lead**: Yang
-- **Project Manager**: Tony
-- **Team Members**:
-    - Nam (Policy Evalution Module Lead)
-    - Mangat (Injestion Module Lead)
-    - Alja (Report Module Lead)
-
-## 8. Resources Required
-- compute: workers/cron jobs
+## 7. Resources Required
+- compute: monolith process
+- Grafana deployment
 - storage
 - possible queueing system
 
-## 9. Risk Management Plan
+## 8. Risk Management Plan
 - Lack of money to run infrastructure
     - Mitigation: Run locally
 - No access to business registration number
     - Mitigation: Find other policies that we can easily evaluate
+    - Data & stat analysis
 - PII
     - Mitigation: Store only what is needed
 - Unable to extract information from Airbnb listings
-    - Mitigation: None, this project depends on this premise 
+    - Mitigation: this project depends on this premise
+    - Work with local governments, Airbnb API integration
