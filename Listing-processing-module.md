@@ -47,7 +47,7 @@ The listing and policy mapping can be implemented with the Strategy Pattern, whi
 
 ### Contracts
 
-#### Input from Report Module:
+#### Input from Listing database:
 - Listing object with the following attributes:
 	- Listing id
 	- Listing address
