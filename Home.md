@@ -31,7 +31,23 @@
 - **Start Date**: `2024-04-10`
 - **End Date**: `2024-07-10`
 - **Milestones**:
-- ***TBD***
+    - Phase 1 MVP: 1 month
+        1. Data ingestion can obtain all of Airbnb Vancouver listings
+        2. Data ingestion can obtain listing location (Long, Lat), property type and business number
+        3. Listings evaluation engine created with mock data
+        4. Listings can be store via mock repository
+        5. Listings can be fetched via mock repository
+    - Phase 2 MUP: 1 month
+        1. Listing evaluation engine can evaluate with Business Registration Number policy
+        2. Listings stored via repo
+        3. Listings fetched via repo
+        4. Grafana Dashboard fetch from repo
+        5. Infrastructure setup
+    - Phase 3: 1 month
+        1. Data listings in all of lower mainland
+        2. Possible additional policies added or Business registration number policy refined
+        3. Refine and enhance Grafana Dashboard
+        4. Weekly cadance
 
 ## 6. Key Stakeholders
 - Government of BC
