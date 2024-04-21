@@ -13,7 +13,7 @@ To ensure Airbnb compliance with local rules and regulations, data scraping is n
 ## Scope
 
 - Scraping only Vancouver listings
-- Retrieving limited information, including location, registration number, and Airbnb ID
+- Retrieving limited information, including location(approximate latitude and longitude), registration number, and Airbnb ID
 
 ## Goals
 
@@ -46,7 +46,7 @@ The primary goal of this project is to gather comprehensive information on all A
 
 ### Listing
 
-- Stores data for the Airbnb listing, including Airbnb ID, registration ID, and location
+- Stores data for the Airbnb listing, including Airbnb ID, registration ID, and location(approximate latitude and longitude)
 
 ## Alternative Design
 
