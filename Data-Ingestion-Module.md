@@ -46,7 +46,14 @@ The primary goal of this project is to gather comprehensive information on all A
 
 ### Listing
 
-- Stores data for the Airbnb listing, including Airbnb ID, registration ID, and location(approximate latitude and longitude)
+- Stores data for the Airbnb listing
+   - airbnb ID
+   - registration ID  
+   - location(approximate latitude and longitude)
+   - max guest occupancy
+   - basic items(how many baths, beds, entire home to rent etc)
+
+
 
 ## Alternative Design
 
