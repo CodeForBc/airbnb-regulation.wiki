@@ -31,7 +31,7 @@ The primary goal of this project is to gather comprehensive information on all A
 
 ## Detailed Design
 
-### Scraper
+### DataCollector
 
 - Utilizing Scrapy for data scraping from Airbnb (python)
 
@@ -55,7 +55,7 @@ The primary goal of this project is to gather comprehensive information on all A
 
 ## Testing Strategies
 
-- **Scraper:**
+- **DataCollector:**
   - Utilize Selenium to test data scraping from Airbnb
   - using scrapy's own testing utilities
 
