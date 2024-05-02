@@ -26,9 +26,7 @@ The primary goal of this project is to gather comprehensive information on all A
 
 ## Overview
 
-![image](https://github.com/CodeForBc/airbnb-regulation/assets/19850401/5a554b8e-a6e3-4d90-8cec-35f76d6443d6)
-
-
+![image](https://github.com/CodeForBc/airbnb-regulation/assets/19850401/e816af1a-bfd4-4171-a7fc-d8e8148130ab)
 
 ## Detailed Design
 
