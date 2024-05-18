@@ -47,13 +47,18 @@ The primary goal of this project is to gather comprehensive information on all A
 ### Listing
 
 - Stores data for the Airbnb listing
-   - airbnb ID
-   - registration ID  
-   - location(approximate latitude and longitude)
-   - max guest occupancy
-   - basic items(how many baths, beds, entire home to rent etc)
-
-
+   - airbnb ID (airbnb_listing_id : string)
+   - registration number  (registration_number : string)
+   - city (location : string)
+   - Latitude (latitude : string)
+   - Longitude (longitude : string)
+   - Listing Name (name : string)
+   - Listing title (title : string)
+   - Max guest occupancy (person_capacity : string)
+   - Type of Listing (room_type : string)
+   - Baths (baths : string)
+   - Beds (beds : string)
+  
 
 ## Alternative Design
 
