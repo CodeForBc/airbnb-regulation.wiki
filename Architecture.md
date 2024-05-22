@@ -32,3 +32,8 @@ airbnb-regulation-dashboard
     * average days available
     * average days available (illegal airbnbs)
     * etc...
+
+
+## Database Schema
+
+![image](https://github.com/CodeForBc/airbnb-regulation/assets/19850401/7131d791-8c9c-4f3f-ae97-bd8731a879dc)
