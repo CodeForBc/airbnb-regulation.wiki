@@ -40,7 +40,7 @@ Follow the branch naming convention for clarity:
    - Assign yourself to the issue to indicate that you're working on it.
    - If you have any questions or need clarification regarding the issue, feel free to ask in the issue thread section.
 2. **Project Board**
-   - Navigate to the [project board](https://github.com/orgs/CodeForBc/projects/).
+   - Navigate to the [project board](https://github.com/orgs/CodeForBc/projects/2).
    - Locate the corresponding task card for your feature.
    - Drag the card to the 'In Progress' column to signify that you are actively working on it.
 
@@ -55,7 +55,7 @@ Follow the branch naming convention for clarity:
 
 ### After Creating the Pull Request
 
-1. Navigate to the [project board](https://github.com/orgs/CodeForBc/projects/) again.
+1. Navigate to the [project board](https://github.com/orgs/CodeForBc/projects/2) again.
 2. Locate the corresponding task card for your feature.
 3. Drag the card to the 'In Review'.
 4. Link the pull request you created to the related issue on the task card.
