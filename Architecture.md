@@ -35,8 +35,7 @@ airbnb-regulation-dashboard
 
 
 ## Database Schema
-[Database File](https://lucid.app/lucidchart/6356646a-e0b3-4012-8b31-838c5b580b2c/edit?invitationId=inv_c737c387-fee0-4019-b633-f17e4f8888e3&page=0_0#)    
-
-
-![image](https://github.com/user-attachments/assets/2c17e366-0b82-4a8a-87aa-b1ca10d1022f)
+[Database File](https://lucid.app/lucidchart/6356646a-e0b3-4012-8b31-838c5b580b2c/edit?invitationId=inv_c737c387-fee0-4019-b633-f17e4f8888e3&page=0_0#)
+    
+![image](https://github.com/user-attachments/assets/ec8f7087-4aab-4359-b53c-9338273424a4)
 
