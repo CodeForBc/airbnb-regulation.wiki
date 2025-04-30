@@ -56,13 +56,13 @@
 
 ## 7. Resources Required
 - compute: monolith process
-- Grafana deployment
-- storage
-- possible queueing system
+- Cloud Provider (AWS) for hosting infrastructure
+- Web domain
+- Persistant Storage (Cloud DB)
 
 ## 8. Risk Management Plan
 - Lack of money to run infrastructure
-    - Mitigation: Run locally
+    - Mitigation: Run locally for development
 - No access to business registration number
     - Mitigation: Find other policies that we can easily evaluate
     - Data & stat analysis
