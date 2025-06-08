@@ -35,13 +35,13 @@ Harvester gets invoked by `harvest-listings/` GET endpoint on the django server.
 
 **Known Architectural Issues**:
 * Harvester and Policy Processer run as cron expressions and rely on the date to create/fetch listings. Policy processor can only begin processing records after Harvester finishes running. This timing is currently based on estimates on how much records we process based on our geographical size and location that coordinates point. If policy processor gets invoked before harvester is finished - certain listings will skipped getting evaluated.
- * The architecture can be made event-driven for a more robust integration.
+  * The architecture can be made event-driven for a more robust integration.
 * If any Celery Task gets throttled multiple times from the airbnb server and the harvester fails - the listing is missed. 
- * There needs to be a Dead Letter Queue (DLQ) to put the listing that did not get harvested with the details.
+  * There needs to be a Dead Letter Queue (DLQ) to put the listing that did not get harvested with the details.
 * When the harvester is invoked, there is no graceful way to stop the harvester other than killing the celery task container.
- * We need to expose another endpoint to stop the harvester
+  * We need to expose another endpoint to stop the harvester
 * Policy Processor blocks the django endpoint while it runs. It can get invoked twice which might create race conditions between the two runs.
- * Policy Processor runs need to be event driven with a deterministic batch size for each run.
+  * Policy Processor runs need to be event driven with a deterministic batch size for each run.
 
 
 ## Database Schema
