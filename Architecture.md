@@ -35,7 +35,7 @@ Harvester gets invoked by `harvest-listings/` GET endpoint on the django server.
 8. Policy Processor puts processed results into the PostGresDB.
 9. Graphana server hits the PostGresDB to power the dashboard.
 
-** Known Architectural Issues**:
+**Known Architectural Issues**:
 * Harvester and Policy Processer run as cron expressions and rely on the date to create/fetch listings. Policy processor can only begin processing records after Harvester finishes running. This timing is currently based on estimates on how much records we process based on our geographical size and location that coordinates point. If policy processor gets invoked before harvester is finished - certain listings will skipped getting evaluated.
  * The architecture can be made event-driven for a more robust integration.
 * If any Celery Task gets throttled multiple times from the airbnb server and the harvester fails - the listing is missed. 
