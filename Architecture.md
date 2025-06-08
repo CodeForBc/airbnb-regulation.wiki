@@ -1,7 +1,20 @@
-![Architecture Diagram](https://github.com/CodeForBc/airbnb-regulation/assets/40151580/3b09292e-b6b9-46aa-858a-ee44afcbec29)
+![Architecture Diagram](https:
+![CodeForBCPolicyScoutArchitectureV3 drawio](https://github.com/user-attachments/assets/a4eeb445-f399-488a-ae31-17eae7113e31)
 
-airbnb-regulation
-* Single Process that consist of two modules
+### Overall Project Architecture (as of Jun 2025)
+`airbnb-regulation` repository contains two microservices
+ * Harvester
+ * Policy Processor
+
+Both microservices run on a django server inside a docker container. Both services update a common Postgres database. This database powers the frontend UI dashboards running Graphana.
+
+The entire system runs on an AWS EC2 with PostGresDB running on Amazon RDS.
+
+## Harvester
+This service scrapes the listing data from the web based on the latitude and longitude information and publishes the data to the PostGres DB.
+Latitudes and Longitude define the scope of geographic area to find the listings. This information is put inside `CITY_COORDINATE_BOUNDARY`. Based on these co-ordinates, the harvester creates dynamic rectagular boxes and hits the AirBnB servers to find listings. These listings are then passed to 
+
+* 
 * Data Injection Module
     * Ingest data from Airbnb
     * Map and validate data
