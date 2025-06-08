@@ -17,8 +17,6 @@ Harvester gets invoked by `harvest-listings/` GET endpoint on the django server.
 <TODO>
 
 ## Architecture Diagram
-
-![Architecture Diagram]
 ![CodeForBCPolicyScoutArchitectureV4 drawio](https://github.com/user-attachments/assets/24854984-2e99-40ea-aff2-b891ababa37e)
 
 
