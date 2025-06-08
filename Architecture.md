@@ -42,6 +42,7 @@ Policy Processor gets invoked by `evaluate-policies` GET endpoint on the django 
   * We need to expose another endpoint to stop the harvester
 * Policy Processor blocks the django endpoint while it runs. It can get invoked twice which might create race conditions between the two runs.
   * Policy Processor runs need to be event driven with a deterministic batch size for each run.
+* HTTP GET is a idempotent operation but neither `harvest-listings/` nor `evaluate-policies` are truly idempotent as they consume API key quota from the dependent services. They both update the database however, they runs should not create duplicate records if the rundate is same for both the operations.
 
 
 ## Database Schema
