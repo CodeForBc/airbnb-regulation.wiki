@@ -11,10 +11,10 @@ The entire system runs on an AWS EC2 with PostGresDB running on Amazon RDS.
 ### Component Information
 
 #### Harvester
-Harvester gets invoked by `harvest-listings/` GET endpoint on the django server. This service runs a Celery task and scrapes the listing data from the web based on the latitude and longitude information and publishes the data to the PostGres DB. Latitudes and Longitude define the scope of geographic area to find the listings. This information can be found inside `CITY_COORDINATE_BOUNDARY`. Based on these co-ordinates, the harvester creates dynamic rectagular boxes and spawns `ListingSpiders` (using Scrapy). These spiders hit the AirBnB servers to find listings. These listings are then processed to extract detailed information and stored inside PostGres DB.
+Harvester gets invoked by `harvest-listings/` GET endpoint on the django server. This service runs a Celery task and scrapes the listing data from the web based on the latitude and longitude information and publishes the data to the PostGres DB. Latitudes and Longitude define the scope of geographic area to find the listings. This information can be found inside `CITY_COORDINATE_BOUNDARY`. Based on these co-ordinates, the harvester creates dynamic rectagular boxes and spawns `ListingSpiders` (using Scrapy). These spiders hit the AirBnB servers to find listings. These listings are then processed to extract detailed information and stored inside `Listing` table in the PostGres DB.
 
 #### Policy Processor
-<TODO>
+Policy Processor gets invoked by `evaluate-policies` GET endpoint on the django server. It runs on a separate docker container than Harvester.  The GET endpoint expects a `rundate` parameter that policy processor uses to fetch the data stored by Harvester in the PostGres DB. These listings are evaluated against a set of policies (currently: `IssuedRegistrationNumberPolicy` & `ValidRegistrationNumberPolicy`) and the output is stored inside `ListingPolicyResult` table in the PostGres DB.
 
 ## Architecture Diagram
 ![CodeForBCPolicyScoutArchitectureV4 drawio](https://github.com/user-attachments/assets/24854984-2e99-40ea-aff2-b891ababa37e)
